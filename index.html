@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff0f4">
+    <title>Um cantinho para você</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <main class="page">
+
+        <header class="top">
+
+            <div class="mini-heart">♥</div>
+
+            <p class="eyebrow">UM CANTINHO SÓ SEU</p>
+
+            <h1>Oi, meu amor.</h1>
+
+            <p class="intro">
+                Seja qual for o seu dia, sempre existe uma
+                mensagem minha esperando por você.
+            </p>
+
+        </header>
+
+        <section class="message-panel">
+
+            <div class="panel-heading">
+                <span class="sparkle">✦</span>
+                <h2>O que seu coração precisa hoje?</h2>
+                <span class="sparkle">✦</span>
+            </div>
+
+            <p class="hint">
+                Escolha uma opção e abra sua mensagem.
+            </p>
+
+            <div class="mood-grid" id="moodGrid">
+
+                <button class="mood-button" data-mood="sad">
+                    <span class="mood-icon">☁️</span>
+                    <span>Estou triste</span>
+                    <small>Um abraço em palavras</small>
+                </button>
+
+                <button class="mood-button" data-mood="miss">
+                    <span class="mood-icon">💌</span>
+                    <span>Estou com saudade</span>
+                    <small>Um pedacinho de mim</small>
+                </button>
+
+                <button class="mood-button" data-mood="happy">
+                    <span class="mood-icon">☀️</span>
+                    <span>Estou feliz</span>
+                    <small>Quero comemorar com você</small>
+                </button>
+
+                <button class="mood-button" data-mood="insecure">
+                    <span class="mood-icon">🫶</span>
+                    <span>Estou insegura</span>
+                    <small>Leia isso com carinho</small>
+                </button>
+
+                <button class="mood-button" data-mood="angry">
+                    <span class="mood-icon">🌧️</span>
+                    <span>Estou com raiva</span>
+                    <small>Respira um pouquinho</small>
+                </button>
+
+                <button class="mood-button" data-mood="love">
+                    <span class="mood-icon">💗</span>
+                    <span>Preciso de carinho</span>
+                    <small>Tenho amor de sobra</small>
+                </button>
+
+            </div>
+
+            <article class="letter hidden" id="letter">
+
+                <div class="letter-top">
+                    <span id="letterEmoji">💗</span>
+                    <span class="letter-label">
+                        UMA MENSAGEM PARA VOCÊ
+                    </span>
+                </div>
+
+                <h3 id="letterTitle"></h3>
+
+                <p id="letterText"></p>
+
+                <div class="letter-signature">
+                    Com todo meu amor,
+                    <span>Seu Amor ♥</span>
+                </div>
+
+                <button class="back-button" id="backButton">
+                    ← Escolher outra mensagem
+                </button>
+
+            </article>
+
+        </section>
+
+        <button class="surprise-button" id="surpriseButton">
+            ✧ Tenho uma surpresa para você ✧
+        </button>
+
+        <p class="footer">
+            Feito com amor, pensando em você. <span>♥</span>
+        </p>
+
+    </main>
+
+    <div class="modal hidden" id="surpriseModal">
+
+        <div class="modal-card">
+
+            <button class="close-modal" id="closeModal">×</button>
+
+            <div class="big-heart">♥</div>
+
+            <p class="eyebrow">SÓ MAIS UMA COISINHA...</p>
+
+            <h2 id="surpriseTitle">
+                Você é meu lugar favorito.
+            </h2>
+
+            <p>
+                Não importa se o dia foi incrível ou complicado,
+                se estamos pertinho ou morrendo de saudade:
+                eu continuo escolhendo você.
+
+                Obrigado por existir e por deixar meus dias
+                mais bonitos.
+            </p>
+
+            <strong>Eu te amo, meu amor. ♥</strong>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
